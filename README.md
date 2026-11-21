@@ -13,7 +13,7 @@
   <a href="mailto:darshitachaurasia07@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/darshita-chaurasia">
+  <a href="https://www.linkedin.com/in/darshita-chaurasia-094581156/">
   <img src="https://img.shields.io/badge/LinkedIn-Darshita%20Chaurasia-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="https://github.com/darshitachaurasia">
@@ -23,114 +23,56 @@
 
 ---
 
-# 👩‍💻 About Me
+## About me
 
-🎓 **B.Tech – Electronics & Communication Engineering**  
-📍 Institute of Engineering & Technology, Lucknow (2023–2027)
+I'm Darshita, an Electronics and Communication Engineering student at IET Lucknow, graduating in 2027. I build full-stack applications in TypeScript and Node.js. At Neural City, I worked on maps that let people explore city rankings and road-level data. For TradeSeekho, I connected agricultural markets and crop price forecasts in one application.
 
-💡 I enjoy building **scalable web applications, AI-powered tools, and data dashboards** that solve real-world problems.
+## Selected projects
 
-⚡ Current Focus
-- Full Stack Development (MERN + Next.js)
-- Generative AI Applications
-- Data Structures & Competitive Programming
-- Data Visualization & Dashboards
+### TradeSeekho · Oilseed hedging platform
 
-🏆 **Smart India Hackathon Finalist**  
-🤖 **Mentor at IET Robotics Club**
+Farmers, farmer producer organizations, and buyers can look up 7-day and 15-day mandi price forecasts for a crop and market. I built the Express APIs, implemented JWT authentication and role-based access, designed MongoDB schemas for bids and historical prices, and integrated the Python forecasting service. I led the team to the **Smart India Hackathon 2025 Grand Finale**.
 
----
+[Try TradeSeekho](https://hedging-frontened.vercel.app/) · [Forecasting service](https://github.com/darshitachaurasia/TS_ml_backend) · [API repository](https://github.com/ayushrajput545/hedging-platform-backend)
 
-# 🚀 Tech Stack
+### ConnectPro · AI career counsellor
 
-### Languages
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,sql"/>
+ConnectPro scores career-domain fit from assessment answers and uses LangChain to turn the results into a personalized roadmap. I built the session and mentor-matching APIs and used Redux to carry answers from the quiz to the results page. **20+ beta users** tested the assessment flow.
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind"/>
+[Try ConnectPro](https://connect-pro-rust.vercel.app/) · [Source code](https://github.com/darshitachaurasia/connectPro)
 
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres"/>
+## Experience
 
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,azure"/>
+**Neural City · Software Engineer Intern**  
+July–November 2025
 
-Libraries & Tools  
-Leaflet.js • ApexCharts • Mantine UI • Material UI • Shadcn/UI • JWT Auth
+I built and deployed 10+ geospatial dashboards and developed services for city rankings and analytics. My mapping work included snapping location data to roads and validating image metadata. [Neural City Rankings](https://ranking.neuralcity.in/) · [City Score](https://mycityscore.in/)
 
----
+**Serene Minds · Founding Software Engineer Intern**  
+August 2024–July 2025
 
-# 💼 Experience
+I led the frontend migration from Mantine to Material UI, built 40+ reusable modules, and used Next.js server-side rendering to improve first-page load performance. [Serene Minds](https://www.sereneminds.life/) · [Wellness platform](https://wellness.sereneminds.life/)
 
-### Full Stack & Product Intern — Neural City (Remote)
-**Jul 2025 – Nov 2025**
+## Competitive programming
 
-• Built **10+ urban data dashboards** using TypeScript & Python  
-• Implemented **geospatial mapping with Leaflet.js**  
-• Designed **real-time analytics visualizations using ApexCharts**
+I've solved **400+ algorithmic problems** and reached a **peak LeetCode contest rating of 1728**. One recent C++ problem I worked on was finding how many edits an array needs to form a mountain. I used a max-heap to track adjustment costs from each end, then compared possible peak positions.
 
----
+[LeetCode](https://leetcode.com/u/darshitachaurasia07/) · [Take U Forward](https://takeuforward.org/profile/darshita_ch) · [Codolio](https://codolio.com/profile/darshitach)
 
-### Freelance Web Developer — Serene Minds
-**Jun 2025 – Jul 2025**
+## Mentorship and recognition
 
-• Refactored legacy UI improving **SEO performance by 25%**  
-• Built promotional platform for **WhatsApp automation product**
+- **IET Robotics Club** — Mentored 50+ engineering students in Git, modular software development, and data structures.
+- **Hult Prize** — Our team placed in the global top 100 out of 10,000+ teams and earned an invitation to the Boston Global Summit.
+- **GDSC WOW 2024** — Co-organized technical workshops at IET Lucknow for an event serving 500+ student developers.
 
----
+## Technical skills
 
-### Frontend Developer Intern — Serene Minds
-**Aug 2024 – Nov 2024**
-
-• Built foundational UI architecture using **React + Mantine**
-
----
-
-# 🔥 Projects
-
-### Oilseed Hedging Platform (SIH Finalist)
-Python • MongoDB • GenAI
-
-• ML-driven commodity price prediction system  
-• AI chatbot providing financial insights  
-• **National finalist in Smart India Hackathon**
-
----
-
-### ConnectPro – AI Career Platform
-MERN • JWT • GenAI
-
-• AI engine recommending **career paths based on skillsets**  
-• Implemented **3-tier RBAC system (Admin, Mentor, Mentee)**
-
----
-
-### Urban Dashboard System
-TypeScript • Python • Leaflet.js • ApexCharts
-
-• Built **data visualization dashboards for city metrics**  
-• Real-time geospatial analytics
-
----
-
-# 🏆 Achievements
-
-🏆 Smart India Hackathon Finalist (Top 5%)  
-🤖 Mentor — IET Robotics Club  
-🌍 Hult Prize Participant  
-🏅 Multiple Olympiad Medals
-
----
-
-# 📈 Competitive Programming
-
-LeetCode  
-https://leetcode.com/u/darshitachaurasia07/
-
-TakeUForward Profile  
-https://takeuforward.org/profile/darshita.chaurasia
-
-Currently solving **Striver A2Z DSA Sheet**
+| Area | Technologies |
+| --- | --- |
+| Languages | C++, TypeScript, JavaScript, SQL |
+| Frontend and maps | React, Next.js, Redux, Material UI, shadcn/ui, Leaflet |
+| Backend and data | Node.js, Express, MongoDB, REST APIs, JWT, role-based access control |
+| AI integration | LangChain, retrieval-augmented generation, vector search, Hugging Face |
 
 ---
 
@@ -156,7 +98,7 @@ Currently solving **Striver A2Z DSA Sheet**
 <img src="https://img.shields.io/badge/Email-Let's%20Talk-red?style=for-the-badge&logo=gmail">
 </a>
 
-<a href="https://linkedin.com/in/darshita-chaurasia">
+<a href="https://www.linkedin.com/in/darshita-chaurasia-094581156/">
 <img src="https://img.shields.io/badge/LinkedIn-Darshita-blue?style=for-the-badge&logo=linkedin">
 </a>
 
